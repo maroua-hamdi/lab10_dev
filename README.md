@@ -28,6 +28,7 @@ Le projet a été testé sur un émulateur Pixel 5 dans Android Studio.
 
 ## Structure du projet
 
+```
 AndroidNavigationDrawer/
 │
 ├── app/
@@ -54,6 +55,7 @@ AndroidNavigationDrawer/
 │                   ├── ic_home_xml.xml
 │                   ├── ic_dashboard_xml.xml
 │                   └── ic_list_xml.xml
+```
 
 
 ## Captures d’écran
