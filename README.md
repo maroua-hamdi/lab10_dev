@@ -28,34 +28,32 @@ Le projet a été testé sur un émulateur Pixel 5 dans Android Studio.
 
 ## Structure du projet
 
-NavigationDrawerDemo/
+AndroidNavigationDrawer/
 │
 ├── app/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/
-│   │   │   │   └── com/example/navigationdrawerdemo/
-│   │   │   │       ├── MainActivity.java
-│   │   │   │       ├── BlankFragment.java
-│   │   │   │       ├── BlankFragment2.java
-│   │   │   │       └── FragmentList.java
-│   │   │   │
-│   │   │   ├── res/
-│   │   │   │   ├── layout/
-│   │   │   │   │   ├── activity_main.xml
-│   │   │   │   │   ├── content_main.xml
-│   │   │   │   │   ├── fragment_blank.xml
-│   │   │   │   │   └── fragment_blank2.xml
-│   │   │   │   │
-│   │   │   │   ├── menu/
-│   │   │   │   │   └── activity_main_drawer.xml
-│   │   │   │   │
-│   │   │   │   └── drawable/
-│   │   │   │       ├── ic_home_xml.xml
-│   │   │   │       ├── ic_dashboard_xml.xml
-│   │   │   │       └── ic_list_xml.xml
-│
-
+│   └── src/
+│       └── main/
+│           ├── java/
+│           │   └── com/example/navigationdrawer/
+│           │       ├── MainActivity.java
+│           │       ├── BlankFragment.java
+│           │       ├── BlankFragment2.java
+│           │       └── FragmentList.java
+│           │
+│           └── res/
+│               ├── layout/
+│               │   ├── activity_main.xml
+│               │   ├── content_main.xml
+│               │   ├── fragment_blank.xml
+│               │   └── fragment_blank2.xml
+│               │
+│               ├── menu/
+│               │   └── activity_main_drawer.xml
+│               │
+│               └── drawable/
+│                   ├── ic_home_xml.xml
+│                   ├── ic_dashboard_xml.xml
+│                   └── ic_list_xml.xml
 
 
 ## Captures d’écran
